@@ -1,0 +1,6 @@
+# Configuration locale
+gestion_etudiants/config/database.php
+
+# Fichiers temporaires
+*.log
+.DS_Store
