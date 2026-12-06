@@ -36,4 +36,4 @@ Elle permet de gérer les étudiants, les cours et les notes.
 6. Démarrer Apache et MySQL depuis XAMPP.
 
 7. Ouvrir dans le navigateur :
-   http://localhost/gestion_etudiants/
+   http://localhost/gestion_etudiants/auth/login.php
